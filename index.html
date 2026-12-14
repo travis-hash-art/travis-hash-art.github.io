@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portofolio of a cybersecurity student">
+    <title>Travis | Cybersecurity Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!_ _ NAVIGATION BAR _ _>
+    ,<header>
+        <nav class="navbar">
+            <a href="#home" class="logo">TRAVIS<span>.DEV</span></a>
+            <button class="menu-togggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+            <ul class="nav-links" id="nav-links"> <li><a href="#home"> HOME</a></li><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
+            <button id="theme-toggle" class="theme-button" aria-label="Switch colour theme"></button>
+        </nav>
+    </header>
+
+    <main>
+        <!_ _ HOME SECTION _ _>
+        <section id="home" class="hero"> <div class="hero-content"><p class="greeting">HELLO, WORLD! I'M</p>
+        <h1>Travis</h1><h2>Cybersecurity Student</h2>
+    <p class="hero-description">Iam passionate about cybersecurity, ethical hacking, networking and digital forensics. I enjoy learning how systems work and how to make them more secure</p>
+<div class="hero-button"><a href="#projects" class="btn secondary-btn">View my Projects</a>
+<a href="#contact" class="btn secondary btn">Contact Me</a>
+</div>
+</div>
+<div class="hero icon" aria-label="Cybersecurity illustratiion"><span aria-hidden="true"></span>
+</div>
+</section>
+
+<!_ _ ABOUT SECTION _ _>
+<section id="about" class="selection">
+    <h2 class="section-title">About Me</h2>
+    <p class="selection-intro">Alittle information about my education, interests and techinical abilities.</p>
+    <div class="about-content">
+        <div class="about-text">
+            <h3>Who am I?</h3>
+            <P>
+                Iam a university student pursuing computer Security and Forensics. Iam interested in understanding computer systems, indentifying security vulnerabilities and protecting digital information
+            </P>
+            <p>My learning journey includes linux administration, Python programming, computer networking nad digital forensivs investigation.</p>
+            <h3>Education</h3>
+            <p><strong>Institution:</strong>Jaramogi Oginga Odinga University of Science and Technology</p>
+            <p><strong>Programme:</strong>Computer security and Forensics</p>
+            <p><strong>Year</strong> year two</p>
+        </div>
+        <div class="skills">
+            <h3>Technical Skills</h3>
+            <div class="skill-list"><span>Linux</span>
+            <span>Python</span>
+            <span>Bash Scripting</span>
+            <span>Networking</span>
+            <span>Digital Forensics</span>
+            <span>Cybersecurity Fundamentals</span>
+            <span>Virtualization</span>
+            <span>HTML & CSS</span>
+        </div>
+        </div>
+    </div>
+</section>
+<!_ _ PROJECTS SECTION_ _>
+<section id="projects" class="section">
+    <h2 class="section-title">My Projects</h2>
+    <p class="section-intro">Practical projects and learning experiences from my cybersecurity journey.
+    </p>
+    <div class="project-container">
+        <article class="project-card">
+            <h3>Python Network Scanner</h3>
+            <p>A python learning project exploring socket programming, hostname resolution and Tcp connectivity checks.</p>
+            <span classs="project-tag">Python</span>
+            <a href="#" class="project-link">View Project</a>
+        </article>
+        <article class="project-card">
+            <h3>Passive Reconnaissance</h3>
+            <p> A passive reconnaisance study examining publicly available information about Safaricom withhin the permitted assessment scope</p>
+            <span class="project-tag">OSINT</span>
+            <a href="https://github.com/travis-hash-art/Safaricom-passive-reconnaissance-report"
+            target="_blank" rel="noopener noreferrer"
+            class="project_link">View project</a>
+        </article>
+        <article class="project-card">
+            <h3>Incident response lab</h3>
+            <p>Practical learning in digital forensic investigation including memory analysis and windows event log examination</p>
+            <a href="#" class="project-link">View Project</a>
+        </article>
+        <article class="project-card">
+            <h3>University group Project</h3>
+            <p>A collaborative academic project involving system analysis, design and teamwork.</p>
+            <span class="project-link">Teamwork</span>
+            <a href="#" clss="project-link">View Group Project</a>
+        </article>
+    </div>
+</section>
+<!_ _ CONTACT SECTION _ _>
+<section id="contact" class="section">
+    <h2 class="section-title">Contact Me</h2>
+    <p class="secton-intro">Have a project, opportunity or question? Feel free to get in touch.
+    </p>
+    <div class="contact-container">
+        <div class="contact-details">
+            <h3>Let's Connect</h3>
+            <p>Email:
+                <a href="mailto:travismisigo@gmail.com">
+                    travismisigo@gmail.com
+                </a>
+            </p>
+            <p>Github:
+                <a href="https://github.com/travis-hash-art"
+                target="_blank" rel="noopener noreferrer">My Github Profile</a>
+            </p>
+            <p>LinkedIn:
+                <a href="https://www.linkedin.com/"
+                target="_blank" rel="noopener noreferrer">My LinkedIn</a>
+            </p>
+        </div>
+        <form id="contact-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required minlength="2">
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="frorm-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" placeholder="Write your message" required minlength="10"></textarea>
+            </div>
+            <button type="submit" class="btn primary-btn">Send Message</button>
+            <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+    </div>
+</section>
+    </main>
+
+    <!_ _ FOOTER_ _>
+    <footer>
+        <p>
+            &copy; 2026 Travis. All Rights Reserved.
+        </p>
+        <p>Built with HTML, CSS and JavaScript.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

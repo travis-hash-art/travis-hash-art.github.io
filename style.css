@@ -1,0 +1,361 @@
+/* 1. GLOBAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --background: #0b1120;
+    --surface: #151f32;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --border: #263449;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1,6;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* 2. NAVIGATION */
+header {
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1100px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--text);
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--text);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--text);
+}
+
+.menu-toggle,
+.theme-button {
+    background: none;
+    border: none;
+    color: var(--text);
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.menu-toggle{
+    display: none;
+}
+
+/* 3. HOME SECTION */
+.hero {
+    min-height: 85vh;
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.greeting {
+    color: var(--accent);
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 75px);
+    margin: 10px 0;
+}
+
+.hero h2 {
+    color: var(--accent);
+    font-size: 28px;
+}
+
+.hero-description {
+    max-width: 550px;
+    color: var(--muted);
+    margin: 20px 0;
+}
+
+.hero-icon {
+    font-size: 150px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* 4. BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid var(--accent);
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.primary-btn {
+    background-color: var(--accent);
+    color: #07111f;
+}
+
+.secondary-btn {
+    color: var(--accent);
+    background: transparent;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* 5. GENERAL SECTIONS */
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 25px;
+}
+
+.section-tittle {
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.section-intro {
+    color: var(--muted);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* 6. ABOUT SECTION */
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.about-text h3,
+.skills h3 {
+    color: var(--accent);
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    color: var(--muted);
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills-list span {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* 7. PROJECTS SECTION */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 25px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.project-card h3 {
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color:var(--muted);
+    margin-bottom: 20px;
+}
+
+.project-tag {
+    display: inline-block;
+    background-color: #12334a;
+    color: #7dd3fc;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.project-link {
+    display: block;
+    color: var(--accent);
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+/* 8. CONTACT SECTION */
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-details h3 {
+    color: var(--accent);
+    margin-bottom: 20px;
+}
+
+.contact-details a {
+    color: var(--accent);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+.form-group textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--accent);
+}
+
+#form-status {
+    margin-top: 15px;
+    color: var(--accent);
+}
+
+/* 9. FOOTER */
+footer {
+    background-color: var(--surface);
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+}
+
+/* 10. LIGHT THEME */
+
+body.light-theme {
+    --background: #f1f5f9;
+    --surface: #ffffff;
+    --text: #172033;
+    --muted: #475569;
+    --accent: #0369a1;
+    --border: #cbd5e1;
+}
+
+/* 11.MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding: 20px 0;
+        gap: 15px;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        min-height: auto;
+        padding-top: 65px;
+    }
+    .hero-buttons {
+        justify-content: center;
+    }
+    .hero-icon {
+        font-size: 100px;
+    }
+    .about-content,
+    .project-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+    .section {
+        padding: 60px 20px;
+    }
+}
